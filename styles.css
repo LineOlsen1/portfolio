@@ -367,3 +367,28 @@ img {
     text-align: center;
   }
 }
+
+.haunted-figures {
+  display: grid;
+  grid-template-columns: minmax(0, 746fr) minmax(0, 269fr);
+  gap: clamp(24px, 5vw, 72px);
+  margin-top: 16px;
+}
+
+.haunted-figures figure { margin: 0; }
+.haunted-figures figcaption { margin-bottom: 8px; font-weight: 700; }
+.haunted-test-labels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 4px;
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  .haunted-process > p { display: block; }
+  .haunted-figures { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .haunted-figures figure + figure {
+    width: min(100%, 229px);
+    justify-self: center;
+  }
+}
