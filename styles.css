@@ -344,3 +344,26 @@ img {
   .case-screens img { width: 100%; }
   .case-result { padding-bottom: 48px; }
 }
+
+.case-process-wide {
+  margin-top: 16px;
+  border-radius: 12px;
+}
+
+@media (max-width: 767px) {
+  .case-cover-uncropped { aspect-ratio: auto; }
+  .case-contact-all-sizes {
+    display: block;
+    padding: 30px 0 32px;
+  }
+
+  .case-contact-all-sizes .container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .case-page main .case-contact-all-sizes h2 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+}
