@@ -100,7 +100,7 @@ img {
   padding-block: 63px 60px;
 }
 
-.projects h2 { margin-bottom: 30px; }
+.projects h1 { margin-bottom: 30px; }
 .project + .project {
   margin-top: 86px;
   border-top: 1px solid var(--project-background);
@@ -144,10 +144,11 @@ img {
   padding-right: min(8.2vw, 118px);
 }
 
-.about h2 { grid-area: title; font-weight: 700; }
+.about h1 { grid-area: title; font-weight: 700; }
 .portrait { grid-area: portrait; }
 .bio { grid-area: bio; }
 .bio p + p { margin-top: 1em; }
+.about-contact { padding-bottom: 36px; }
 
 .contact {
   background: var(--wine);
@@ -187,7 +188,7 @@ img {
   }
 
   .projects { padding-block: 36px 40px; border-top: 0; }
-  .projects h2 { margin-bottom: 20px; }
+  .projects h1 { margin-bottom: 20px; }
   .project + .project {
     margin-top: 20px;
     padding-top: 16px;
@@ -391,4 +392,109 @@ img {
     width: min(100%, 229px);
     justify-self: center;
   }
+}
+
+/* Forsidens foto, overskrift og indgang til Om mig */
+.home-page .site-header {
+  width: 100%;
+  min-height: 78px;
+  padding: 0 29px 12px;
+}
+
+.home-page .site-header .site-nav {
+  gap: 30px;
+  font-weight: 700;
+}
+
+.home-hero {
+  position: relative;
+  min-height: 53.96vw;
+  overflow: hidden;
+}
+
+.home-hero-photo {
+  position: absolute;
+  inset: 0;
+  left: -1.39%;
+  width: 102.71%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 5%;
+}
+
+.home-hero-content {
+  position: relative;
+  padding-block: clamp(32px, 5vw, 72px);
+}
+
+.home-hero h1 {
+  font-size: clamp(2rem, 4.45vw, 4rem);
+  font-weight: 700;
+}
+
+.home-project-button {
+  min-height: 46px;
+  margin-top: 14px;
+  padding-inline: 18px;
+  background: var(--wine);
+  color: var(--paper);
+  font-size: .9375rem;
+  font-weight: 800;
+}
+
+.home-about-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 17px;
+  color: var(--wine);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.home-about-button {
+  flex-shrink: 0;
+  min-width: 186px;
+  min-height: 69px;
+  border: 1px solid currentColor;
+  font-weight: 800;
+}
+
+@media (max-width: 767px) {
+  .home-page .site-header {
+    min-height: 44px;
+    padding: 0 24px;
+    gap: 8px;
+  }
+
+  .home-page .site-header .brand { font-size: 1rem; }
+  .home-page .site-header .site-nav { gap: clamp(8px, 3.6vw, 14px); }
+
+  .home-hero { min-height: 55.13vw; }
+  .home-hero-photo { left: -2.56%; width: 104.87%; }
+  .home-hero-content { padding-block: 12px; }
+  .home-hero h1 { max-width: none; font-size: 1.25rem; }
+
+  .home-project-button {
+    min-width: 87px;
+    min-height: 26px;
+    margin-top: 5px;
+    padding-inline: 9px;
+    font-size: .5rem;
+  }
+
+  .home-about-intro {
+    justify-content: flex-start;
+    padding-block: 13px 10px;
+    font-size: .6875rem;
+  }
+
+  .home-about-button {
+    min-width: 69px;
+    min-height: 28px;
+    font-size: .625rem;
+  }
+
+  .home-about-intro p { letter-spacing: -.012em; }
 }

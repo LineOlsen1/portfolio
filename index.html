@@ -6,91 +6,41 @@
   <title>Line Olsen | Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="home-page">
   <header class="site-header" id="top">
     <a class="brand" href="#top">Line Olsen</a>
     <nav class="site-nav" aria-label="Hovedmenu">
-      <a href="#projekter">Projekter</a>
-      <a href="#om-mig">Om mig</a>
-      <a href="#kontakt">Kontakt</a>
+      <a href="projekter.html">Projekter</a>
+      <a href="om-mig.html">Om mig</a>
+      <a href="mailto:lio001@edu.zealand.dk">Kontakt</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero container" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">Ro og overblik i din digitale kommunikation</h1>
-        <p>Jeg hjælper mindre webshops med at planlægge indhold og skabe tekster og opslag.</p>
-        <a class="button hero-button" href="mailto:lio001@edu.zealand.dk">Kontakt mig</a>
-      </div>
-      <img class="hero-image" src="assets/images/hero.png" width="496" height="535" alt="">
-    </section>
-
-    <section class="projects" id="projekter" aria-labelledby="projects-title">
-      <h2 class="container" id="projects-title">Udvalgte projekter</h2>
-
-      <article class="project">
-        <div class="project-layout container">
-          <div class="project-copy">
-            <h3>sammen.</h3>
-            <p>Fra research om frivillighed til et webkoncept, der gør det lettere at finde og tilmelde sig en aktivitet.</p>
-            <a class="project-link" href="sammen.html">Se projekt</a>
-          </div>
-          <img class="project-image" src="assets/images/sammen.png" width="777" height="390" alt="Forsiden af sammen. med en guide til frivillige aktiviteter">
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="project-layout container">
-          <div class="project-copy">
-            <h3>Grøn Start</h3>
-            <p>Fra interviews til en begynderguide, hvor det er let at se, hvad man skal bruge, og hvad der kan vente.</p>
-            <a class="project-link" href="groen-start.html">Se projekt</a>
-          </div>
-          <img class="project-image" src="assets/images/groen-start.png" width="777" height="390" alt="Forsiden af Grøn Start med en guide til stueplanter">
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="project-layout container">
-          <div class="project-copy">
-            <h3>Haunted Hill</h3>
-            <p>Et website til et fiktivt halloweenevent med fokus på, hvordan farver, kontrast og tydelige knapper gør siden lettere at bruge for personer med rødblindhed.</p>
-            <a class="project-link" href="haunted-hill.html">Se projekt</a>
-          </div>
-          <img class="project-image" src="assets/images/haunted-hill.png" width="777" height="390" alt="Forsiden af Haunted Hill med flagermus og en mørk skov">
-        </div>
-      </article>
-    </section>
-
-    <section class="about" id="om-mig" aria-labelledby="about-title">
-      <div class="about-layout container">
-        <h2 id="about-title">Hvem er Line?</h2>
-        <img class="portrait" src="assets/images/line-olsen.png" width="450" height="383" alt="Portræt af Line Olsen">
-        <div class="bio">
-          <p>Jeg læser multimediedesign og har en baggrund som pædagogisk koordinator med ledelsesansvar. I den rolle var jeg vant til at prioritere, holde overblik over mange opgaver på én gang og tilpasse min kommunikation til mennesker med forskellige behov.</p>
-          <p>Jeg er forperson for Mtoto Tanzania, en dansk forening, der sammen med lokale samarbejdspartnere støtter børn, unge og familier i Tanzania. Her formidler jeg foreningens arbejde til blandt andre medlemmer og sponsorer. Jeg driver også Bondei, hvor jeg rådgiver danskere, der planlægger en rejse til Tanzania.</p>
-          <p>Jeg tager den erfaring med, når jeg planlægger indhold til hjemmesider og sociale medier. Jeg starter med at finde ud af, hvem jeg taler til, og hvad de har brug for at vide. Det hjælper mig med at vælge, hvad der skal fortælles, og hvordan det bliver let at forstå.</p>
-        </div>
+    <section class="home-hero" aria-labelledby="hero-title">
+      <img class="home-hero-photo" src="assets/images/boefler.jpg" width="1086" height="724" alt="Fire bøfler på en græsslette med bjerge i baggrunden">
+      <div class="container home-hero-content">
+        <h1 id="hero-title">Digitalt design og indhold<br>til mindre danske virksomheder.</h1>
+        <a class="button home-project-button" href="projekter.html">Se mine projekter</a>
       </div>
     </section>
 
-    <section class="contact" id="kontakt" aria-labelledby="contact-title">
-      <h2 id="contact-title">Skal vi tale om din webshop?</h2>
-      <a class="button contact-button" href="mailto:lio001@edu.zealand.dk">
-        <span class="desktop-label">Skriv til mig</span>
-        <span class="mobile-label">Kontakt mig</span>
-      </a>
+    <section class="container home-about-intro" aria-label="Introduktion til Om mig">
+      <a class="button home-about-button" href="om-mig.html">Om mig</a>
+      <p>Jeg starter med at forstå dem jeg designer til.</p>
     </section>
   </main>
-
-  <footer class="site-footer container">
-    <a class="brand" href="#top">Line Olsen</a>
-    <nav class="site-nav" aria-label="Sidefodsmenu">
-      <a href="#projekter">Projekter</a>
-      <a href="#om-mig">Om mig</a>
-      <a href="#kontakt">Kontakt</a>
-    </nav>
-  </footer>
+  <script>
+    // Bevar de gamle sektionslinks fra projektsiderne.
+    const destinations = {
+      '#projekter': 'projekter.html',
+      '#om-mig': 'om-mig.html',
+      '#kontakt': 'om-mig.html#kontakt'
+    };
+    const destination = destinations[window.location.hash];
+    if (destination) {
+      window.location.replace(destination);
+    }
+  </script>
 </body>
 </html>
