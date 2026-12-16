@@ -6,32 +6,42 @@
   <title>Om mig | Line Olsen</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="about-page">
   <header class="site-header" id="top">
     <a class="brand" href="index.html">Line Olsen</a>
     <nav class="site-nav" aria-label="Hovedmenu">
       <a href="projekter.html">Projekter</a>
-      <a href="om-mig.html">Om mig</a>
+      <a href="om-mig.html" aria-current="page">Om mig</a>
       <a href="mailto:lio001@edu.zealand.dk">Kontakt</a>
     </nav>
   </header>
 
   <main>
-    <section class="about" id="om-mig" aria-labelledby="about-title">
-      <div class="about-layout container">
-        <h1 id="about-title">Hvem er Line?</h1>
-        <img class="portrait" src="assets/images/line-olsen.png" width="450" height="383" alt="Portræt af Line Olsen">
-        <div class="bio">
-          <p>Jeg læser multimediedesign og har en baggrund som pædagogisk koordinator med ledelsesansvar. I den rolle var jeg vant til at prioritere, holde overblik over mange opgaver på én gang og tilpasse min kommunikation til mennesker med forskellige behov.</p>
-          <p>Jeg er forperson for Mtoto Tanzania, en dansk forening, der sammen med lokale samarbejdspartnere støtter børn, unge og familier i Tanzania. Her formidler jeg foreningens arbejde til blandt andre medlemmer og sponsorer. Jeg driver også Bondei, hvor jeg rådgiver danskere, der planlægger en rejse til Tanzania.</p>
-          <p>Jeg tager den erfaring med, når jeg planlægger indhold til hjemmesider og sociale medier. Jeg starter med at finde ud af, hvem jeg taler til, og hvad de har brug for at vide. Det hjælper mig med at vælge, hvad der skal fortælles, og hvordan det bliver let at forstå.</p>
-        </div>
-      </div>
-    </section>
+    <div class="container about-content">
+      <h1>Om mig</h1>
+      <p class="about-intro">Jeg hedder Line Olsen. Jeg arbejder med kommunikation og digitalt design og kan godt lide at gøre det lettere for folk at forstå et tilbud, finde et svar eller tage det næste skridt. Det vil jeg gerne hjælpe mindre danske virksomheder med.</p>
 
-    <div class="container about-contact">
-      <a id="kontakt" class="button hero-button" href="mailto:lio001@edu.zealand.dk">Kontakt mig</a>
+      <img class="about-photo" src="assets/images/line-tanzania.jpg" width="1536" height="2056" alt="Line Olsen sidder ved et bord sammen med en kvinde i Tanzania og skriver på et ark papir">
+
+      <section>
+        <h2>Min baggrund</h2>
+        <p>Som forperson i Mtoto Tanzania arbejder jeg blandt andet med nyhedsbreve og med at fortælle danske støtter hvad der sker i foreningen og hos vores samarbejdspartnere i Tanzania. I Bondei rådgiver jeg om rejser til Tanzania. Her handler det om at gøre mange informationer overskuelige, så kunden ved hvad der skal besluttes nu, og hvad der kan vente.</p>
+        <p>Jeg læser multimediedesign og bygger videre på den erfaring med brugerresearch og webdesign.</p>
+      </section>
+
+      <section>
+        <h2>Sådan arbejder jeg</h2>
+        <p>Når jeg arbejder med en hjemmeside, starter jeg med at finde ud af hvad besøgende kommer for. På en side om en ydelse kan det fx være at forstå hvad de får, og hvordan de kommer i kontakt. De spørgsmål bruger jeg til at vælge hvad der skal stå først, og hvor det næste skridt skal være synligt.</p>
+      </section>
     </div>
+
+    <section class="contact about-contact-banner" id="kontakt" aria-labelledby="about-contact-title">
+      <h2 id="about-contact-title">
+        <span class="desktop-label">Skal vi tale om din virksomhed?</span>
+        <span class="mobile-label">Skal vi tale om din virksomhed?</span>
+      </h2>
+      <a class="button hero-button" href="mailto:lio001@edu.zealand.dk">Kontakt mig</a>
+    </section>
   </main>
 </body>
 </html>
