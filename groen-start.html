@@ -11,21 +11,38 @@
   <meta property="og:title" content="Grøn Start – Digital guide til stueplanter | Line Olsen">
   <meta property="og:description" content="I Grøn Start brugte Line Olsen interviews til at udvikle en digital guide der hjælper nye planteejere med at vælge og passe deres første stueplante.">
   <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
 </head>
-<body class="case-page project-case-page">
+<body class="case-page">
   <header class="site-header">
     <a class="brand" href="index.html">Line Olsen</a>
+    <nav class="site-nav" aria-label="Hovedmenu">
+      <a href="projekter.html">Projekter</a>
+      <div class="nav-dropdown">
+        <a href="om-mig.html">Om mig</a>
+        <button class="nav-toggle" type="button" aria-label="Undermenu til Om mig" aria-expanded="false" aria-controls="about-submenu" hidden>
+          <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-submenu" id="about-submenu" hidden>
+          <a href="saadan-arbejder-jeg.html">Sådan arbejder jeg</a>
+        </div>
+      </div>
+      <a href="mailto:lio001@edu.zealand.dk">Kontakt</a>
+    </nav>
   </header>
 
   <main>
-    <div class="container project-case-content">
+    <div class="container case-content">
       <div class="case-intro">
         <a class="case-back" href="projekter.html">Tilbage til projekter</a>
         <h1>Grøn Start</h1>
         <p>En digital begynderguide der hjælper nye planteejere med at vælge og passe deres første stueplante.</p>
+        <p class="case-contribution">Jeg gennemførte interviewene, udviklede konceptet og designede Figma-prototypen.</p>
       </div>
 
-      <img class="case-cover project-case-cover" src="assets/images/groen-start.png" width="777" height="390" alt="Grøn Starts forside med teksten Grønne planter i en travl hverdag">
+      <div class="case-cover">
+        <img src="assets/images/groen-start.png" width="777" height="390" alt="Grøn Starts forside med teksten Grønne planter i en travl hverdag">
+      </div>
 
       <section>
         <h2>Opgave og målgruppe</h2>
@@ -38,10 +55,14 @@
       </section>
 
       <section>
-        <h2>Fra interviews til en begynderguide</h2>
-        <p>Interviewene viste at begyndere havde brug for et hurtigt overblik. Derfor delte jeg guiden op i korte kort. Med <em>Det kan vente</em> viser jeg at ny jord og ompotning kun er nødvendigt hvis planten har brug for det. På den måde bliver det tydeligt hvad brugeren skal tage stilling til først.</p>
-        <div class="project-case-media groen-guide">
+        <div class="case-feature">
+          <div class="case-feature-copy">
+            <h2>Fra interviews til en begynderguide</h2>
+            <p>Interviewene viste at begyndere havde brug for et hurtigt overblik. Derfor delte jeg guiden op i korte kort. Med <em>Det kan vente</em> viser jeg at ny jord og ompotning kun er nødvendigt hvis planten har brug for det. På den måde bliver det tydeligt hvad brugeren skal tage stilling til først.</p>
+          </div>
+          <div class="case-media groen-guide">
           <img src="assets/images/groen-start-udstyr.png" width="1231" height="247" alt="Det kan vente. Ny jord og ompotning er kun nødvendigt hvis planten har brug for det.">
+        </div>
         </div>
       </section>
 
@@ -51,7 +72,7 @@
       </section>
     </div>
 
-    <section class="contact project-case-contact" aria-labelledby="case-contact-title">
+    <section class="contact case-banner" aria-labelledby="case-contact-title">
       <h2 id="case-contact-title">
         <span class="desktop-label">Skal vi tale om din virksomhed?</span>
         <span class="mobile-label">Skal vi tale om din virksomhed?</span>

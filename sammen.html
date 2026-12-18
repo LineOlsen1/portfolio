@@ -11,21 +11,36 @@
   <meta property="og:title" content="sammen. – Figma-prototype til frivillige aktiviteter | Line Olsen">
   <meta property="og:description" content="Line Olsen stod for research, koncept og design i sammen. Hendes Figma-prototype gør det lettere at finde og tilmelde sig frivillige aktiviteter.">
   <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
 </head>
-<body class="case-page sammen-page">
+<body class="case-page">
   <header class="site-header">
     <a class="brand" href="index.html">Line Olsen</a>
+    <nav class="site-nav" aria-label="Hovedmenu">
+      <a href="projekter.html">Projekter</a>
+      <div class="nav-dropdown">
+        <a href="om-mig.html">Om mig</a>
+        <button class="nav-toggle" type="button" aria-label="Undermenu til Om mig" aria-expanded="false" aria-controls="about-submenu" hidden>
+          <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-submenu" id="about-submenu" hidden>
+          <a href="saadan-arbejder-jeg.html">Sådan arbejder jeg</a>
+        </div>
+      </div>
+      <a href="mailto:lio001@edu.zealand.dk">Kontakt</a>
+    </nav>
   </header>
 
   <main>
-    <div class="container sammen-content">
+    <div class="container case-content">
       <div class="case-intro">
         <a class="case-back" href="projekter.html">Tilbage til projekter</a>
         <h1>sammen.</h1>
         <p>En interaktiv prototype der gør det lettere at finde frivillige aktiviteter og melde sig til dem.</p>
+        <p class="case-contribution">Jeg stod for research, koncept og design og byggede prototypen i Figma.</p>
       </div>
 
-      <div class="case-cover">
+      <div class="case-cover case-cover-sammen">
         <img src="assets/images/sammen.png" width="777" height="390" alt="sammen. – Gør en forskel når du har tid">
       </div>
 
@@ -40,19 +55,27 @@
       </section>
 
       <section>
-        <h2>Fra interesse til tilmelding</h2>
-        <p>Jeg viste tid, sted og varighed på aktivitetskortet så brugeren kan vurdere om aktiviteten passer ind i hverdagen, før de melder sig til.</p>
-        <img class="sammen-example" src="assets/images/sammen-tilmelding.png" width="1275" height="744" alt="Aktivitetsside med tid, sted og tilmelding til strandoprydning på Amager">
+        <div class="case-feature">
+          <div class="case-feature-copy">
+            <h2>Fra interesse til tilmelding</h2>
+            <p>Jeg viste tid, sted og varighed på aktivitetskortet så brugeren kan vurdere om aktiviteten passer ind i hverdagen, før de melder sig til.</p>
+          </div>
+          <img class="case-media" src="assets/images/sammen-tilmelding.png" width="1275" height="744" alt="Aktivitetsside med tid, sted og tilmelding til strandoprydning på Amager">
+        </div>
       </section>
 
       <section>
-        <h2>Resultat og læring</h2>
-        <p>I den færdige interaktive prototype i Figma kan brugeren finde en frivillig aktivitet, se tid og sted og gå videre til tilmelding. Jeg lærte hvor meget rækkefølgen betyder. Før brugeren er klar til at tilmelde sig, skal de kunne se hvad de siger ja til.</p>
-        <img class="sammen-example sammen-discovery" src="assets/images/sammen-find-aktivitet.png" width="987" height="429" alt="Find din næste frivilligaktivitet i dag">
+        <div class="case-feature">
+          <div class="case-feature-copy">
+            <h2>Resultat og læring</h2>
+            <p>I den færdige interaktive prototype i Figma kan brugeren finde en frivillig aktivitet, se tid og sted og gå videre til tilmelding. Jeg lærte hvor meget rækkefølgen betyder. Før brugeren er klar til at tilmelde sig, skal de kunne se hvad de siger ja til.</p>
+          </div>
+          <img class="case-media sammen-discovery" src="assets/images/sammen-find-aktivitet.png" width="987" height="429" alt="Find din næste frivilligaktivitet i dag">
+        </div>
       </section>
     </div>
 
-    <section class="contact sammen-contact" aria-labelledby="case-contact-title">
+    <section class="contact case-banner" aria-labelledby="case-contact-title">
       <h2 id="case-contact-title">
         <span class="desktop-label">Skal vi tale om din virksomhed?</span>
         <span class="mobile-label">Skal vi tale om din virksomhed?</span>

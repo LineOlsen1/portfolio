@@ -11,21 +11,38 @@
   <meta property="og:title" content="Haunted Hill – Farvevalg med fokus på rødblindhed | Line Olsen">
   <meta property="og:description" content="I gruppeprojektet Haunted Hill undersøgte Line Olsen målgruppen og afprøvede farver til et fiktivt halloweenarrangement med fokus på rødblindhed.">
   <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
 </head>
-<body class="case-page project-case-page">
+<body class="case-page">
   <header class="site-header">
     <a class="brand" href="index.html">Line Olsen</a>
+    <nav class="site-nav" aria-label="Hovedmenu">
+      <a href="projekter.html">Projekter</a>
+      <div class="nav-dropdown">
+        <a href="om-mig.html">Om mig</a>
+        <button class="nav-toggle" type="button" aria-label="Undermenu til Om mig" aria-expanded="false" aria-controls="about-submenu" hidden>
+          <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-submenu" id="about-submenu" hidden>
+          <a href="saadan-arbejder-jeg.html">Sådan arbejder jeg</a>
+        </div>
+      </div>
+      <a href="mailto:lio001@edu.zealand.dk">Kontakt</a>
+    </nav>
   </header>
 
   <main>
-    <div class="container project-case-content">
+    <div class="container case-content">
       <div class="case-intro">
         <a class="case-back" href="projekter.html">Tilbage til projekter</a>
         <h1>Haunted Hill</h1>
         <p>Et website til et fiktivt halloweenarrangement hvor gæster kan finde program, praktisk information og billetter.</p>
+        <p class="case-contribution">Jeg havde ansvar for tre af gruppens researchspørgsmål. Gruppen traf designbeslutningerne sammen.</p>
       </div>
 
-      <img class="case-cover project-case-cover" src="assets/images/haunted-hill.png" width="777" height="390" alt="Haunted Hills forside med flagermus og teksten Tør du træde ind i mørket?">
+      <div class="case-cover">
+        <img src="assets/images/haunted-hill.png" width="777" height="390" alt="Haunted Hills forside med flagermus og teksten Tør du træde ind i mørket?">
+      </div>
 
       <section>
         <h2>Opgave og målgruppe</h2>
@@ -38,17 +55,24 @@
       </section>
 
       <section>
-        <h2>Fra farvetest til farvevalg</h2>
-        <p>Da vi simulerede protanopi, fremstod den oprindelige lilla tone blå. Vi fravalgte den lilla og valgte en marineblå baggrund der stadig passede til den mørke stemning. Den lyse gulgrønne farve brugte vi til at fremhæve knappen med billettilbuddet.</p>
-        <div class="project-case-media haunted-comparison">
-          <div class="haunted-sample">
-            <img src="assets/images/haunted-hill-farvetest.png" width="746" height="162" alt="Farvetest uden protanopi. Baggrunden er lilla.">
+        <div class="case-feature">
+          <div class="case-feature-copy">
+            <h2>Fra farvetest til farvevalg</h2>
+            <p>Da vi simulerede protanopi, fremstod den oprindelige lilla tone blå. Vi fravalgte den lilla og valgte en marineblå baggrund der stadig passede til den mørke stemning.</p>
           </div>
-          <div class="haunted-sample haunted-sample-simulated">
-            <img src="assets/images/haunted-hill-farvetest.png" width="746" height="162" alt="Farvetest med simuleret protanopi. Baggrunden fremstår blå.">
+          <div class="case-media haunted-comparison">
+            <div class="haunted-sample">
+              <img src="assets/images/haunted-hill-farvetest.png" width="746" height="162" alt="Farvetest uden protanopi. Baggrunden er lilla.">
+            </div>
+            <div class="haunted-sample haunted-sample-simulated">
+              <img src="assets/images/haunted-hill-farvetest.png" width="746" height="162" alt="Farvetest med simuleret protanopi. Baggrunden fremstår blå.">
+            </div>
           </div>
         </div>
-        <img class="project-case-media haunted-offer" src="assets/images/haunted-hill-farvevalg.png" width="370" height="232" alt="Lys gulgrøn knap med billettilbud på en marineblå baggrund">
+        <div class="case-feature">
+          <p>Den lyse gulgrønne farve brugte vi til at fremhæve knappen med billettilbuddet.</p>
+          <img class="case-media haunted-offer" src="assets/images/haunted-hill-farvevalg.png" width="370" height="232" alt="Lys gulgrøn knap med billettilbud på en marineblå baggrund">
+        </div>
       </section>
 
       <section>
@@ -57,7 +81,7 @@
       </section>
     </div>
 
-    <section class="contact project-case-contact" aria-labelledby="case-contact-title">
+    <section class="contact case-banner" aria-labelledby="case-contact-title">
       <h2 id="case-contact-title">
         <span class="desktop-label">Skal vi tale om din virksomhed?</span>
         <span class="mobile-label">Skal vi tale om din virksomhed?</span>
