@@ -3,33 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Line Olsen arbejder med kommunikation, digitalt design og indhold til mindre danske virksomheder. Se hendes udvalgte projekter.">
-  <title>Line Olsen | Digitalt design og indhold</title>
+  <meta name="description" content="Se Line Olsens portfolio med tre projekter fra multimediedesign. Hun arbejder med digital kommunikation og webdesign til mindre danske virksomheder.">
+  <title>Line Olsen | Portfolio med digitalt design og indhold</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="da_DK">
+  <meta property="og:site_name" content="Line Olsen">
+  <meta property="og:title" content="Line Olsen | Portfolio med digitalt design og indhold">
+  <meta property="og:description" content="Se Line Olsens portfolio med tre projekter fra multimediedesign. Hun arbejder med digital kommunikation og webdesign til mindre danske virksomheder.">
   <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
 </head>
 <body class="home-page">
   <header class="site-header" id="top">
     <a class="brand" href="#top">Line Olsen</a>
     <nav class="site-nav" aria-label="Hovedmenu">
       <a href="projekter.html">Projekter</a>
-      <a href="om-mig.html">Om mig</a>
+      <div class="nav-dropdown">
+        <a href="om-mig.html">Om mig</a>
+        <button class="nav-toggle" type="button" aria-label="Undermenu til Om mig" aria-expanded="false" aria-controls="about-submenu" hidden>
+          <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-submenu" id="about-submenu" hidden>
+          <a href="saadan-arbejder-jeg.html">Sådan arbejder jeg</a>
+        </div>
+      </div>
       <a href="mailto:lio001@edu.zealand.dk">Kontakt</a>
     </nav>
   </header>
 
   <main>
     <section class="home-hero" aria-labelledby="hero-title">
-      <img class="home-hero-photo" src="assets/images/boefler.jpg" width="1086" height="724" alt="Fire bøfler på en græsslette med bjerge i baggrunden">
+      <img class="home-hero-photo" src="assets/images/boefler.jpg" width="1086" height="724" alt="">
       <div class="container home-hero-content">
         <h1 id="hero-title">Digitalt design og indhold<br>til mindre danske virksomheder.</h1>
         <a class="button home-project-button" href="projekter.html">Se mine projekter</a>
       </div>
     </section>
 
-    <section class="container home-about-intro" aria-label="Introduktion til Om mig">
-      <a class="button home-about-button" href="om-mig.html">Om mig</a>
-      <p>Jeg starter med at forstå dem jeg designer til.</p>
-    </section>
+    <div class="container home-about">
+      <a class="home-about-card" href="om-mig.html" aria-labelledby="home-about-label">
+        <img src="assets/images/line-olsen.png" width="450" height="383" alt="Portræt af Line Olsen">
+        <div class="home-about-copy">
+          <p>Jeg hedder Line Olsen og arbejder med digital kommunikation og webdesign.</p>
+          <span id="home-about-label">Læs mere om mig <span aria-hidden="true">→</span></span>
+        </div>
+      </a>
+    </div>
   </main>
   <script>
     // Bevar de gamle sektionslinks fra projektsiderne.

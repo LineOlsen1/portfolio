@@ -3,44 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Lær Line Olsen at kende. Hun læser multimediedesign og bruger sin erfaring fra Mtoto Tanzania og Bondei til at gøre information lettere at forstå.">
-  <title>Om mig | Line Olsen</title>
+  <meta name="description" content="Line Olsen læser multimediedesign og arbejder med digital kommunikation og webdesign til mindre danske virksomheder. Læs om hendes baggrund i Mtoto Tanzania.">
+  <title>Om Line Olsen | Digital kommunikation og webdesign</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="da_DK">
+  <meta property="og:site_name" content="Line Olsen">
+  <meta property="og:title" content="Om Line Olsen | Digital kommunikation og webdesign">
+  <meta property="og:description" content="Line Olsen læser multimediedesign og arbejder med digital kommunikation og webdesign til mindre danske virksomheder. Læs om hendes baggrund i Mtoto Tanzania.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "inLanguage": "da",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Line Olsen",
+    "description": "Jeg hedder Line Olsen og arbejder med digital kommunikation og webdesign til mindre danske virksomheder."
+  }
+}
+  </script>
   <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
 </head>
 <body class="about-page">
   <header class="site-header" id="top">
     <a class="brand" href="index.html">Line Olsen</a>
     <nav class="site-nav" aria-label="Hovedmenu">
       <a href="projekter.html">Projekter</a>
-      <a href="om-mig.html" aria-current="page">Om mig</a>
+      <div class="nav-dropdown">
+        <a href="om-mig.html" aria-current="page">Om mig</a>
+        <button class="nav-toggle" type="button" aria-label="Undermenu til Om mig" aria-expanded="false" aria-controls="about-submenu" hidden>
+          <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-submenu" id="about-submenu" hidden>
+          <a href="saadan-arbejder-jeg.html">Sådan arbejder jeg</a>
+        </div>
+      </div>
       <a href="mailto:lio001@edu.zealand.dk">Kontakt</a>
     </nav>
   </header>
 
   <main>
     <div class="container about-content">
-      <h1>Om mig</h1>
-      <p class="about-intro">Jeg hedder Line Olsen. Jeg arbejder med kommunikation og digitalt design og kan godt lide at gøre det lettere for folk at forstå et tilbud, finde et svar eller tage det næste skridt. Det vil jeg gerne hjælpe mindre danske virksomheder med.</p>
+      <div class="about-columns">
+        <h1>Om mig</h1>
+        <p class="about-intro">Jeg hedder Line Olsen og arbejder med digital kommunikation og webdesign til mindre danske virksomheder. Jeg læser multimediedesign og kombinerer min erfaring med professionel kommunikation med research, UX og UI.</p>
+        <img class="about-photo" src="assets/images/line-olsen.png" width="450" height="383" alt="Portræt af Line Olsen">
+      </div>
 
-      <img class="about-photo" src="assets/images/line-tanzania.jpg" width="1536" height="2056" alt="Line Olsen sidder ved et bord sammen med en kvinde i Tanzania og skriver på et ark papir">
-
-      <section>
+      <section class="about-background">
         <h2>Min baggrund</h2>
-        <p>Som forperson i Mtoto Tanzania arbejder jeg blandt andet med nyhedsbreve og med at fortælle danske støtter hvad der sker i foreningen og hos vores samarbejdspartnere i Tanzania. I Bondei rådgiver jeg om rejser til Tanzania. Her handler det om at gøre mange informationer overskuelige, så kunden ved hvad der skal besluttes nu, og hvad der kan vente.</p>
-        <p>Jeg læser multimediedesign og bygger videre på den erfaring med brugerresearch og webdesign.</p>
+            <p>Som bestyrelsesformand for Mtoto Tanzania har jeg løbende dialog med danske virksomheder, både store og små, og med fonde. Jeg formidler foreningens arbejde og tilpasser budskabet til modtageren og formålet med dialogen. Det har givet mig erfaring med at gøre komplekst indhold overskueligt og fremhæve de oplysninger som en virksomhed eller fond har brug for.</p>
       </section>
 
-      <section>
-        <h2>Sådan arbejder jeg</h2>
-        <p>Når jeg arbejder med en hjemmeside, starter jeg med at finde ud af hvad besøgende kommer for. På en side om en ydelse kan det fx være at forstå hvad de får, og hvordan de kommer i kontakt. De spørgsmål bruger jeg til at vælge hvad der skal stå først, og hvor det næste skridt skal være synligt.</p>
-      </section>
+      <a class="button hero-button about-work-link" href="saadan-arbejder-jeg.html">Sådan arbejder jeg</a>
     </div>
 
     <section class="contact about-contact-banner" id="kontakt" aria-labelledby="about-contact-title">
-      <h2 id="about-contact-title">
-        <span class="desktop-label">Skal vi tale om din virksomhed?</span>
-        <span class="mobile-label">Skal vi tale om din virksomhed?</span>
-      </h2>
+      <h2 id="about-contact-title">Skal vi tale om din virksomhed?</h2>
       <a class="button hero-button" href="mailto:lio001@edu.zealand.dk">Kontakt mig</a>
     </section>
   </main>

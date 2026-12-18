@@ -4,15 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Se tre projekter fra Line Olsens første semester på multimediedesign om frivillighed, stueplanter og farvevalg til et halloweenarrangement.">
-  <title>Udvalgte projekter | Line Olsen</title>
+  <title>Udvalgte projekter fra multimediedesign | Line Olsen</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="da_DK">
+  <meta property="og:site_name" content="Line Olsen">
+  <meta property="og:title" content="Udvalgte projekter fra multimediedesign | Line Olsen">
+  <meta property="og:description" content="Se tre projekter fra Line Olsens første semester på multimediedesign om frivillighed, stueplanter og farvevalg til et halloweenarrangement.">
   <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
 </head>
 <body class="projects-page">
   <header class="site-header" id="top">
     <a class="brand" href="index.html">Line Olsen</a>
     <nav class="site-nav" aria-label="Hovedmenu">
       <a href="projekter.html" aria-current="page">Projekter</a>
-      <a href="om-mig.html">Om mig</a>
+      <div class="nav-dropdown">
+        <a href="om-mig.html">Om mig</a>
+        <button class="nav-toggle" type="button" aria-label="Undermenu til Om mig" aria-expanded="false" aria-controls="about-submenu" hidden>
+          <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-submenu" id="about-submenu" hidden>
+          <a href="saadan-arbejder-jeg.html">Sådan arbejder jeg</a>
+        </div>
+      </div>
       <a href="mailto:lio001@edu.zealand.dk">Kontakt</a>
     </nav>
   </header>
